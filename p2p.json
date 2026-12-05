@@ -1,0 +1,31 @@
+{
+ "time": 1796463544,
+ "bid": 1754.14,
+ "ask": 1769.99,
+ "bidMedian": 1750.605,
+ "askMedian": 1774.475,
+ "discarded": {
+  "bid": [
+   {
+    "price": 1760.0,
+    "min": 1000000.0,
+    "max": 6001188.0,
+    "user": "P2P-f9ddcdln"
+   }
+  ],
+  "ask": [
+   {
+    "price": 1763.0,
+    "min": 80000.0,
+    "max": 500000.0,
+    "user": "Vlad_Daniel7"
+   },
+   {
+    "price": 1783.55,
+    "min": 7840.0,
+    "max": 9800000.0,
+    "user": "Shaoran-X"
+   }
+  ]
+ }
+}
